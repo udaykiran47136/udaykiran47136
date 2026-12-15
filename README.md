@@ -26,17 +26,23 @@ I enjoy building practical applications and continuously improving my technical 
 
 ---
 
-## Featured Projects
 
-| Project | Description |
-|---|---|
-| [InvoiceFlow](https://github.com/udaykiran47136/InvoiceFlow) | Automated invoice CSV processing and validation |
-| [ShopSphere](https://github.com/udaykiran47136/shopsphere) | Full-stack e-commerce application |
-| [FinTrack](https://github.com/udaykiran47136/FinTrack-) | Personal finance management application |
-| [Zomato Analysis](https://github.com/udaykiran47136/Zomato-analysis) | Data analytics and business intelligence |
-| [Student Management System](https://github.com/udaykiran47136/Student-management-system) | Python and SQLite desktop application |
-| [Male Fashions](https://github.com/udaykiran47136/Male-Fashions-) | Fashion e-commerce website |
-| [Portfolio](https://github.com/udaykiran47136/portfolio) | Personal developer portfolio |
+## Project Highlights
+
+| Achievement | Details |
+| :--- | :--- |
+| Featured Projects | 7 software and analytics projects |
+| Invoice Automation | 160 sample invoice records processed |
+| Full-Stack Development | Python, Flask, HTML, CSS, JavaScript |
+| Database Management | MySQL and SQLite |
+| Business Intelligence | Power BI, Tableau and Excel |
+| Software Quality | Data validation, testing and error handling |
+
+---
+
+<p align="center">
+  <b>Turning ideas into practical software solutions.</b>
+</p>
 
 ---
 
@@ -49,6 +55,7 @@ I enjoy building practical applications and continuously improving my technical 
 - Cloud Computing
 
 ---
+
 
 ## GitHub Statistics
 
